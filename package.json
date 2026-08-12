@@ -1,0 +1,20 @@
+{
+  "name": "redact-secrets",
+  "version": "1.0.0",
+  "description": "Scrub secrets from text and objects: AWS keys, GitHub tokens, JWTs, PEM blocks, bearer headers, hex/base64 keys",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": ["typescript", "zero-dependencies", "redaction", "secrets", "security", "scrubbing"],
+  "author": "Ruzylo-cloud",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

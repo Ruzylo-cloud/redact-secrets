@@ -1,0 +1,19 @@
+# redact-secrets
+
+> Scrub secrets from text and objects: AWS keys, GitHub tokens, JWTs, PEM blocks, bearer headers, hex/base64 keys.
+
+Detect and redact common secret patterns (AWS/GitHub/JWT/PEM/bearer/hex64). Key-name based object redaction. Report mode lists findings without exposing values. NOT a security boundary.
+
+## API
+
+- `redact(text, config?)` → string
+- `redactObject(obj, config?)` → unknown
+- `report(text, config?)` → Record<string, number>
+
+## Install
+
+```bash
+npm install redact-secrets
+```
+
+Part of the Ferrow open-source toolkit: https://github.com/Ruzylo-cloud/ferrow-toolkit — sponsored by https://ferrow.ai
