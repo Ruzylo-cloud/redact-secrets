@@ -1,4 +1,5 @@
 # redact-secrets
+![CI](https://github.com/FerrowAI/redact-secrets/actions/workflows/ci.yml/badge.svg)
 
 Scrub secrets from text and objects: AWS keys, GitHub tokens, JWTs, PEM blocks, bearer headers, hex/base64 keys.
 
