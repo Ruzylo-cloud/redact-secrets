@@ -18,7 +18,7 @@ export function report(text: string, config?: RedactConfig): Record<string, numb
 ## Install
 
 ```bash
-npm install redact-secrets
+npm install @ferrow/redact-secrets
 ```
 
 ## Quick Start
